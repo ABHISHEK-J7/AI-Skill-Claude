@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #F5F4EE;
+    color: #141413;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Source Serif Pro', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-md font-medium text-sm transition-all duration-200 active:scale-95;
+  }
+  .btn-primary {
+    @apply btn bg-claude-crail text-white hover:bg-claude-crailDark hover:shadow-claudeLg shadow-claude;
+  }
+  .btn-outline {
+    @apply btn border border-claude-border bg-white text-claude-text hover:bg-claude-paper hover:border-claude-crail/30;
+  }
+  .btn-ghost {
+    @apply btn text-claude-text hover:bg-claude-paper;
+  }
+  .btn-dark {
+    @apply btn bg-claude-slate text-white hover:bg-claude-ink;
+  }
+  .card {
+    @apply bg-white rounded-xl border border-claude-border shadow-claude;
+  }
+  .input {
+    @apply w-full px-3 py-2 rounded-md border border-claude-border bg-white text-claude-text focus:outline-none focus:ring-2 focus:ring-claude-crail/50 focus:border-claude-crail transition;
+  }
+  .label {
+    @apply text-sm font-medium text-claude-text mb-1 block;
+  }
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-crail {
+    @apply badge bg-claude-crail/10 text-claude-crailDark;
+  }
+  .badge-manilla {
+    @apply badge bg-claude-manilla/40 text-claude-text;
+  }
+  .badge-slate {
+    @apply badge bg-claude-slate/10 text-claude-slate;
+  }
+  .badge-green { @apply badge bg-green-100 text-green-800; }
+  .badge-red { @apply badge bg-red-100 text-red-800; }
+  .badge-amber { @apply badge bg-amber-100 text-amber-800; }
+}
